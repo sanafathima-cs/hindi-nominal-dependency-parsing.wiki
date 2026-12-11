@@ -1,6 +1,4 @@
-Title: Beyond Seen Associations: Compositional Generalisation in Hindi Nominal Dependency Probing
-
-01: Motivation and Objective
+**Motivation and Objective**
 
 The objective of this initial stage was to identify a research direction within probing of pretrained language models, with a particular interest in understanding the linguistic information encoded in their contextual representations.
 
