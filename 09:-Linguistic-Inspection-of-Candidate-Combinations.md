@@ -14,3 +14,4 @@ Although several candidates showed relatively consistent linguistic patterns, ot
 
 Before proceeding with the probing experiments, the dependency annotations of selected examples need to be examined in greater detail to understand how complex postpositional expressions are represented in the treebank.
 
+To investigate this issue further, I examined the original CoNLL-U annotations of selected examples containing complex postpositional expression. The inspection showed that multiple ADP tokens can be attached directly to the same nominal with the dependency relation case. For example, in expressions such as के बीच, की तरह, and की वजह से, multiple ADP tokens are associated with the same nominal. This confirmed that the current extraction procedure identifies individual ADP tokens even when they form part of a larger postpositional expression. Therefore, the definition of the experiment unit requires further consideration before finalising the candidate combinations.
