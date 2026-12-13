@@ -58,4 +58,5 @@ It is also necessary to consider whether the individual postpositions and depend
 
 The reduction from 26 to 22 candidates demonstrated why this joint analysis was necessary.
 
-At this stage, the 22 combinations are only provisional candidates. The threshold of 50 examples is a preliminary practical choice rather than a statistically established requirement. I still need to examine whether the combinations are linguistically plausible for the intended experiment and verify their evaluation coverage.
+At this stage, the 22 combinations were considered provisional candidates. The threshold of 50 examples was a preliminary practical choice rather than a statistically established requirement.
+I then checked the occurrence of these 22 candidates in the test dataset to assess their evaluation coverage. All 22 combinations were present in the test data although two had relatively low frequencies: (के, nsubj) occurred 13 times and (बीच, obl) occurred 19 times. These counts were recorded as a coverage check and were not used to modify the candidate selection.
