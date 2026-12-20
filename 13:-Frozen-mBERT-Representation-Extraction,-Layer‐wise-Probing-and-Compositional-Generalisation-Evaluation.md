@@ -42,3 +42,6 @@ I selected layer 8 because it had the highest held-out accuracy. Out of 292 held
 I wanted to understand whether these mistakes were connected to particular linguistic contexts rather than just looking at the accuracy score.
 
 
+## Inspecting the incorrect examples:
+I extracted the sentences, nominal forms, postpositions, gold labels and predicted labels for all 46 incorrect examples. These examples show that the same postposition पर occurs in different contexts. Some expressions are related to topics or subjects, some to activities and others to location or time. I noticed that the probe often confused obl with nmod and obj. However I should not assume that these predictions are linguistically unreasonable without examining the actual dependency structures.
+
