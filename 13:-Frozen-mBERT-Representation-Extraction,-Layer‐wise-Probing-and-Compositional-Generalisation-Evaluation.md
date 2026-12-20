@@ -45,3 +45,8 @@ I wanted to understand whether these mistakes were connected to particular lingu
 ## Inspecting the incorrect examples:
 I extracted the sentences, nominal forms, postpositions, gold labels and predicted labels for all 46 incorrect examples. These examples show that the same postposition पर occurs in different contexts. Some expressions are related to topics or subjects, some to activities and others to location or time. I noticed that the probe often confused obl with nmod and obj. However I should not assume that these predictions are linguistically unreasonable without examining the actual dependency structures.
 
+
+## Further error analysis: Head dependency relations:
+I compared the head dependency relations of the 246 correctly predicted examples and the 46 incorrectly predicted examples in the held-out (पर, obl) test group.
+The most frequent head relation was root, with 133 examples of these, 21 were incorrectly predicted, giving an error rate of 15.8%. The conj relation had the highest observed error rate (33.3%, 6 out of 18 examples), followed by acl:relcl(27.3%, 3 out of 11) and obj (22.2%, 8 out of 36).
+Although these differences are intresting some relations have relatively few examples. Therefore the error rates should be treated as descriptive observations rather than reliable evidence that a particular head relation makes prediction more difficult. This completes the main error analysis for the first held-out combination,(पर, obl). The next step is to select and evaluate additional held-out postposition-dependency combinations. This is necessary to determine whether the observed generalisation pattern also appears with other combinations.
